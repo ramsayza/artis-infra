@@ -17,3 +17,9 @@ To work with this repository, you will need the following installed locally:
 The repository is organized by AWS accounts thne by region
 
 Please put all common terrafrom code in _envcommon
+
+## Security Considerations
+
+ - Currently there is no private access so a SDP like appgate should be considered so that protected resources like the EKS cluster endpoints can be moved private
+ - The web app accesses the master password which is dangerous this should be moved to iam-based roles or temporary credentials managed by hashicorp vault
+ - backups need to be tested
