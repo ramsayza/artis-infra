@@ -24,3 +24,9 @@
    - Ensure integration with Kubernetes clusters and configure Flux to sync desired state from Git repositories.
    - Validate that changes to manifests and infrastructure definitions are automatically applied and monitored.
    - Implement security best practices for Git repository access and secret management.
+
+5. **Write Terraform Variables (ACM SSL ID and Route53 Zone ID) to FluxCD Config**
+   - Extract relevant Terraform output variables, such as ACM SSL certificate ID and Route53 Zone ID.
+   - Automatically write these values to the appropriate FluxCD configuration files in the GitHub repository.
+   - Ensure the variables are securely stored and properly referenced within FluxCD manifests.
+   - Test integration to validate that the correct values are being used for deployments.
