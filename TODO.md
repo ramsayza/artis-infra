@@ -18,3 +18,9 @@
    - Ensure logs are centralized and stored securely in an S3 bucket with appropriate encryption and permissions.
    - Set up alerts for any critical activities or unauthorized access attempts based on the logs.
    - Document and verify compliance with audit and security policies.
+  
+4. **Automate FluxCD Install**
+   - Automate the installation and configuration of [FluxCD](https://fluxcd.io/) for GitOps-driven continuous delivery.
+   - Ensure integration with Kubernetes clusters and configure Flux to sync desired state from Git repositories.
+   - Validate that changes to manifests and infrastructure definitions are automatically applied and monitored.
+   - Implement security best practices for Git repository access and secret management.
