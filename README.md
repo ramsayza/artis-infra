@@ -6,9 +6,9 @@ Welcome to the Terragrunt Infrastructure Repository for Artist Works Software Co
 
 To work with this repository, you will need the following installed locally:
 
-- [Terraform](https://www.terraform.io/downloads.html) (vX.X.X)
-- [Terragrunt](https://terragrunt.gruntwork.io/) (vX.X.X)
-- [AWS CLI](https://aws.amazon.com/cli/) (or another cloud provider's CLI as required)
+- [Terraform](https://www.terraform.io/downloads.html) (v1.9.4)
+- [Terragrunt](https://terragrunt.gruntwork.io/) (v0.66.4)
+- [AWS CLI](https://aws.amazon.com/cli/) 
 
 > **Note:** Ensure your credentials and access permissions to the relevant cloud accounts are correctly configured.
 
